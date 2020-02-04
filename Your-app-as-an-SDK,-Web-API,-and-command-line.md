@@ -62,10 +62,14 @@ To run the application:
 
 ```bash
 yourapp
+
 yourapp do-something    # Calls a script in /scripts directory
+
 yourapp directory -h
 yourapp directory list  # Uses Web API client to call the server
+
 yourapp service -h
+...
 ```
 
 Notes:
