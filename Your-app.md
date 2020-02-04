@@ -12,11 +12,9 @@
 
 * Python 3.7+
 
-**Instructions for Web API:**
+## Instructions for Web API
 
 To run the Web API:
-
-    ./requirements-install.sh  # Manually installs "your library" at base path
 
     pip install -r requirements.txt  # Installs public libraries
 
@@ -24,8 +22,8 @@ To run the Web API:
 
 Notes:
 
-* The first line manually pulls a repo into the base path. This might be needed if your repo is "private".
 * Notice the `requirements.txt` file specifies the version numbers. This is important to make sure everything is compatible.
+* We already installed "your library" at the base path, using `./requirements-install.sh`. This might be needed if your repo is "private".
 
 **Instructions for command line application:**
 
