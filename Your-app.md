@@ -16,11 +16,14 @@
 
 To run the Web API:
 
-The first line manually pulls a repo into the base path. This might be needed if your repo is "private".
-
     ./requirements-install.sh  # Manually install dependency at base path
 
     python main.py
+
+Notes:
+
+* The first line manually pulls a repo into the base path. This might be needed if your repo is "private".
+* Notice the `requirements.txt` file specifies the version numbers. This is important to make sure everything is compatible.
 
 **Instructions for command line application:**
 
