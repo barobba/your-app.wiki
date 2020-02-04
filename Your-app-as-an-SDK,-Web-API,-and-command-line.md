@@ -5,8 +5,8 @@
 
 The repositories are listed in the order they are used:
 
-* First, your **application library** is used by your **Web API**.
-* Then, your **Web API client** is used by your **command line**.
+* Your **application library** is used by your **Web API**.
+* Your **Web API client** is used by your **command line**.
 
 Here are the layers:
 
