@@ -12,7 +12,7 @@
 
 * Python 3.7+
 
-**Instructions:**
+**Instructions for Web API:**
 
 To run the Web API:
 
@@ -21,6 +21,8 @@ The first line manually pull a repo into the base path. This might be needed if 
     ./requirements-install.sh  # Manually install dependency at base path
 
     python main.py
+
+**Instructions for command line application:**
 
 To run the command line:
 
