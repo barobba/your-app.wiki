@@ -1,15 +1,19 @@
 **Slides:**
 * [https://docs.google.com/presentation/d/14jAuJ5yEChNyX-glEAgmxtJd5Ys_VGSDG8fAWcpYp7Q/edit?usp=sharing](https://docs.google.com/presentation/d/14jAuJ5yEChNyX-glEAgmxtJd5Ys_VGSDG8fAWcpYp7Q/edit?usp=sharing)
 
-**Repositories (in the order they are used):**
+**Repositories:**
+
+The repositories are listed in the order they are used:
 
 * First, **Your library** is used by your **Web API**.
 * Then, your **Web API client** is used by your **command line**.
 
+Here are the layers:
+
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
-2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) ← run this
+2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) ← run this server
 3. [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
-4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line) ← run this
+4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line) ← run this application
 
 **Requirements:**
 
