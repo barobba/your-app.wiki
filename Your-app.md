@@ -16,7 +16,7 @@
 
 To run the Web API:
 
-The first line manually pull a repo into the base path. This might be needed if your repo is "private".
+The first line manually pulls a repo into the base path. This might be needed if your repo is "private".
 
     ./requirements-install.sh  # Manually install dependency at base path
 
