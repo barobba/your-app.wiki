@@ -27,17 +27,17 @@ Notes:
 
 ## Instructions for command line application
 
-To run the command line:
+To run the commands:
 
     pip install -r requirements.txt
 
     python -m your_app.cli
 
-Building the command
+To build the command
 
     pip install wheel
 
-    ./build.sh  # Or run: python setup.py sdist bdist_wheel
+    python setup.py sdist bdist_wheel
 
 Installing the command
 
@@ -45,4 +45,12 @@ Installing the command
 
 Running command
 
-    your_app
+    yourapp
+
+    yourapp do-something
+
+    yourapp directory -h
+
+    yourapp directory list  # Sample code requires Web API at http://localhost:5000
+
+    yourapp service -h
