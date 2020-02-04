@@ -11,9 +11,9 @@ The repositories are listed in the order they are used:
 Here are the layers:
 
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
-2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) ← run this server
+2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)  ← run your server
 3. [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
-4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line) ← your command line application
+4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)  ← your command line application
 
 **Requirements:**
 
