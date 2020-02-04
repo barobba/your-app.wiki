@@ -69,7 +69,6 @@ yourapp directory -h
 yourapp directory list  # Uses Web API client to call the server
 
 yourapp service -h
-...
 ```
 
 Notes:
