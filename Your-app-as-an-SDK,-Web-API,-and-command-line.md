@@ -10,7 +10,7 @@ The Web API and command line:
 
 Your library and client:
 
-* These are mainly for getting the concept across, and are used by the Web API and command line application.
+* These are mainly for getting the concept across, and are used by the Web API and command line applications above.
 * [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
 * [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
 
