@@ -33,24 +33,24 @@ To run the commands:
 
     python -m your_app.cli
 
-To build the command
+To build the command line application:
 
     pip install wheel
 
     python setup.py sdist bdist_wheel
 
-Installing the command
+To install the command line application:
 
     pip install ./dist/your_app-0.1.0.tar.gz
 
-Running command
+To run the commands:
 
     yourapp
-
     yourapp do-something
-
     yourapp directory -h
-
-    yourapp directory list  # Sample code requires Web API at http://localhost:5000
-
+    yourapp directory list
     yourapp service -h
+
+Notes:
+
+* The sample code requires Web API at `http://127.0.0.1:5000`. You can update the code to point to a different location, or to be more configurable.
