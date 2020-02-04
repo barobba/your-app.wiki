@@ -7,3 +7,13 @@
 * [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)
 * [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
 * [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)
+
+**Requirements:**
+
+* Python 3.7+
+
+**Instructions:**
+
+To run the Web API:
+`pip install -r requirements.txt
+python main.py`
