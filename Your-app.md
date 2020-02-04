@@ -16,6 +16,6 @@
 
 To run the Web API:
 
-1. `pip install -r requirements.txt`
+    `pip install -r requirements.txt`
 
-2. `python main.py`
+    `python main.py`
