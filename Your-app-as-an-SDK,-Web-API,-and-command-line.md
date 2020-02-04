@@ -61,15 +61,15 @@ pip install ./dist/your_app-0.1.0.tar.gz
 To run the application:
 
 ```bash
-yourapp  # Displays usage information
+yourapp                  # Displays usage information
 
-yourapp do-something  # Calls your script in /scripts directory
+yourapp do-something     # Calls your script in /scripts directory
 
-yourapp directory -h
+yourapp directory -h     # Displays usage information
 
 yourapp directory list  # Uses your Web API client to call your server
 
-yourapp service -h
+yourapp service -h      # Displays usage information
 ```
 
 Notes:
