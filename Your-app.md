@@ -33,17 +33,17 @@ To run the commands:
 
     python -m your_app.cli
 
-To build the command line application:
+To build application:
 
     pip install wheel
 
     python setup.py sdist bdist_wheel
 
-To install the command line application:
+To install application:
 
     pip install ./dist/your_app-0.1.0.tar.gz
 
-To run the commands:
+To run the application:
 
     yourapp
     yourapp do-something
