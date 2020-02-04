@@ -24,4 +24,4 @@ To run the command line:
 
     pip install -r requirements.txt
 
-    python -m your_app.cli:main
+    python -m your_app.cli
