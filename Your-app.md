@@ -27,3 +27,17 @@ To run the command line:
     pip install -r requirements.txt
 
     python -m your_app.cli
+
+Building the command
+
+    pip install wheel
+
+    ./build.sh  # Or run: python setup.py sdist bdist_wheel
+
+Installing the command
+
+    pip install ./dist/your_app-0.1.0.tar.gz
+
+Running command
+
+    your_app
