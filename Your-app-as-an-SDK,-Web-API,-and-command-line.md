@@ -63,7 +63,7 @@ To run the application:
 ```bash
 yourapp  # Displays usage information
 
-yourapp do-something  # Calls a script in /scripts directory
+yourapp do-something  # Calls your script in /scripts directory
 
 yourapp directory -h
 
