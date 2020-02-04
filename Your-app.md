@@ -19,3 +19,9 @@ To run the Web API:
     pip install -r requirements.txt
 
     python main.py
+
+To run the command line:
+
+    pip install -r requirements.txt
+
+    python -m your_app.cli:main
