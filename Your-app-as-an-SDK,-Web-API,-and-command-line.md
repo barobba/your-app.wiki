@@ -5,14 +5,14 @@
 
 The Web API and command line:
 
-* [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) - Layer 2
-* [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line) - Layer 4
+* [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi), **layer 2**
+* [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line), **ayer 4**
 
 Your library and client:
 
 * These are mainly for getting the concept across, and are used by the Web API and command line applications above.
-* [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library) - Layer 1
-* [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client) - Layer 3
+* [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library), **layer 1**
+* [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client), **layer 3**
 
 **Requirements:**
 
