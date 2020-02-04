@@ -25,7 +25,7 @@ Notes:
 * Notice the `requirements.txt` file specifies the version numbers. This is important to make sure everything is compatible.
 * We already installed "your library" at the base path, using `./requirements-install.sh`. This might be needed if your repo is "private".
 
-**Instructions for command line application:**
+## Instructions for command line application
 
 To run the command line:
 
