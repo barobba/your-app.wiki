@@ -14,7 +14,7 @@
 
 **Instructions:**
 
-To run the Web API:
+* To run the Web API:
 
     pip install -r requirements.txt
 
