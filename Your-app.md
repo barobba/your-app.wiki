@@ -16,7 +16,9 @@
 
 To run the Web API:
 
-    pip install -r requirements.txt
+We are manually pulling in a repo to the base path. This might be needed if your repo is "private".
+
+    ./requirements-install.sh  # Run script to manually install a dependency at base path
 
     python main.py
 
