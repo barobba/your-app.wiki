@@ -3,10 +3,16 @@
 
 **Repositories:**
 
-* [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
+The Web API and command line:
+
 * [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)
-* [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
 * [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)
+
+Your library and client:
+
+* These are mainly for getting the concept across, and are used by the Web API and command line application.
+* [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
+* [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
 
 **Requirements:**
 
