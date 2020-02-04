@@ -6,7 +6,7 @@
 Here is how the repositories are used:
 
 * Your **command line** uses your **Web API client**.
-* Your **Web API** server uses your **application library**.
+* Your **Web API server** uses your **application library**.
 
 Here are the repositories by layer. The lower-numbered layers are used by the higher-numbered layers.
 
