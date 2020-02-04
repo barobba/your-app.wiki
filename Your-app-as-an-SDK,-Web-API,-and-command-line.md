@@ -3,12 +3,12 @@
 
 **Repositories:**
 
-The repositories are listed in the order they are used:
+Here is how the repositories are used:
 
 * Your **command line** uses your **Web API client**.
 * Your **Web API** server uses your **application library**.
 
-Here are the layers:
+Here are the repositories (listed by layer). The higher-numbered layers are using the lower-numbered layers.
 
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
 2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) ← Runs your server
