@@ -18,7 +18,7 @@ To run the Web API:
 
 We are manually pulling in a repo to the base path. This might be needed if your repo is "private".
 
-    ./requirements-install.sh  # Run script to manually install a dependency at base path
+    ./requirements-install.sh  # Manually install dependency at base path
 
     python main.py
 
