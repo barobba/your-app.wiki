@@ -16,7 +16,7 @@
 
 To run the Web API:
 
-    ./requirements-install.sh  # Manually install "your library" at base path
+    ./requirements-install.sh  # Manually installs "your library" at base path
 
     pip install -r requirements.txt  # Installs public libraries
 
