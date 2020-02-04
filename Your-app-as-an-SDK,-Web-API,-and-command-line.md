@@ -60,4 +60,4 @@ To run the application:
 
 Notes:
 
-* The sample code requires Web API at `http://127.0.0.1:5000`. You can update the code to point to a different location, or to be more configurable.
+* Some of the commands requires your Web API to be running at `http://127.0.0.1:5000`. You can update the code to point to a different location, or to be more configurable.
