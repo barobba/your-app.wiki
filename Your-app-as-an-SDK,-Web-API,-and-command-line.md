@@ -23,7 +23,7 @@ Here are the repositories by layer. The lower-numbered layers are used by the hi
 
 To run the Web API:
 
-```
+```bash
 pip install -r requirements.txt  # Installs public libraries
 
 python main.py
@@ -54,15 +54,19 @@ python setup.py sdist bdist_wheel
 
 To install the application:
 
-    pip install ./dist/your_app-0.1.0.tar.gz
+```bash
+pip install ./dist/your_app-0.1.0.tar.gz
+```
 
 To run the application:
 
-    yourapp
-    yourapp do-something
-    yourapp directory -h
-    yourapp directory list
-    yourapp service -h
+```bash
+yourapp
+yourapp do-something
+yourapp directory -h
+yourapp directory list
+yourapp service -h
+```
 
 Notes:
 
