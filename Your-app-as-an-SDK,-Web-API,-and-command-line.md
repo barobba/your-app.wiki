@@ -1,11 +1,10 @@
 **Slides:**
 * [https://docs.google.com/presentation/d/14jAuJ5yEChNyX-glEAgmxtJd5Ys_VGSDG8fAWcpYp7Q/edit?usp=sharing](https://docs.google.com/presentation/d/14jAuJ5yEChNyX-glEAgmxtJd5Ys_VGSDG8fAWcpYp7Q/edit?usp=sharing)
 
-**Repositories:**
+**Repositories (in the order they are used):**
 
-The repos in order of how they are used.
-
-command line --> Web API client --> Web API --> Your library
+**Your library** is used by your **Web API**.
+Then, your **Web API client** is used by your **command line**.
 
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library), used by Web API
 2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)
