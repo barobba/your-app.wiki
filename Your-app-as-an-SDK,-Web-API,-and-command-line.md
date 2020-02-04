@@ -3,16 +3,14 @@
 
 **Repositories:**
 
-The Web API and command line:
+The repos in order of how they are used.
 
-* [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi), layer 2
-* [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line), layer 4
+command line --> Web API client --> Web API --> Your library
 
-Your library and client:
-
-* These are mainly for getting the concept across, and are used by the Web API and command line applications above.
-* [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library), layer 1
-* [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client), layer 3
+1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library), used by Web API
+2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)
+3. [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client), used by command line
+4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)
 
 **Requirements:**
 
