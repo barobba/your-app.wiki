@@ -3,9 +3,8 @@
 
 **Repositories (in the order they are used):**
 
-**Your library** is used by your **Web API**.
-
-Then, your **Web API client** is used by your **command line**.
+* First, **Your library** is used by your **Web API**.
+* Then, your **Web API client** is used by your **command line**.
 
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
 2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)
