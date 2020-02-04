@@ -23,7 +23,7 @@ Here are the repositories by layer. The lower-numbered layers are used by the hi
 
 To run the Web API:
 
-```python
+```bash
 pip install -r requirements.txt  # Installs public libraries
 
 python main.py
@@ -38,15 +38,19 @@ Notes:
 
 To run the commands:
 
-    pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
 
-    python -m your_app.cli
+python -m your_app.cli
+```
 
 To build the application:
 
-    pip install wheel
+```bash
+pip install wheel
 
-    python setup.py sdist bdist_wheel
+python setup.py sdist bdist_wheel
+```
 
 To install the application:
 
