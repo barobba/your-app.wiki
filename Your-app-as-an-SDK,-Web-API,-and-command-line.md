@@ -7,9 +7,9 @@
 * Then, your **Web API client** is used by your **command line**.
 
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
-2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi)
+2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) ← run this
 3. [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
-4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)
+4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line) ← run this
 
 **Requirements:**
 
