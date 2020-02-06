@@ -11,15 +11,13 @@ Here are the repositories by layer:
 3. [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
 4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)  ← Your command line application
 
-The lower-numbered layers are used by the higher-numbered layers.
-
 **Requirements:**
 
 * Python 3.7+
 
 **Notes:**
 
-Here is how the repositories are used:
+The lower-numbered layers are used by the higher-numbered layers.
 
 * Your **command line** uses your **Web API client**.
 * Your **Web API server** uses your **application library**.
