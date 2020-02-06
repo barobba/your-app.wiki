@@ -1,23 +1,29 @@
-**Slides:**
+## Slides
+
 * [https://docs.google.com/presentation/d/14jAuJ5yEChNyX-glEAgmxtJd5Ys_VGSDG8fAWcpYp7Q/edit?usp=sharing](https://docs.google.com/presentation/d/14jAuJ5yEChNyX-glEAgmxtJd5Ys_VGSDG8fAWcpYp7Q/edit?usp=sharing)
 
-**Repositories:**
+## Repositories
 
-Here is how the repositories are used:
-
-* Your **command line** uses your **Web API client**.
-* Your **Web API server** uses your **application library**.
-
-Here are the repositories by layer. The lower-numbered layers are used by the higher-numbered layers.
+Here are the repositories by layer:
 
 1. [https://github.com/barobba/your-app-library](https://github.com/barobba/your-app-library)
 2. [https://github.com/barobba/your-app-webapi](https://github.com/barobba/your-app-webapi) ← Runs your server
 3. [https://github.com/barobba/your-app-webapi-client](https://github.com/barobba/your-app-webapi-client)
 4. [https://github.com/barobba/your-app-command-line](https://github.com/barobba/your-app-command-line)  ← Your command line application
 
+The lower-numbered layers are used by the higher-numbered layers.
+
 **Requirements:**
 
 * Python 3.7+
+
+**Notes:**
+
+Here is how the repositories are used:
+
+* Your **command line** uses your **Web API client**.
+* Your **Web API server** uses your **application library**.
+
 
 ## Instructions for Web API
 
