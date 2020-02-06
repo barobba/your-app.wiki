@@ -74,4 +74,4 @@ yourapp service -h         # Displays "service" command usage
 
 Notes:
 
-* Some of the commands requires your Web API to be running at `http://127.0.0.1:5000`. You can update the code to point to a different location, or to be more configurable.
+* Some of the example commands call your Web API and expect it to be running at `http://127.0.0.1:5000`. You can update the code to run a different script that doesn't use your Web API, or point to a different URL, or to be more configurable so the user can specify the URL (via command line option or in a config file).
