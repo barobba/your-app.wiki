@@ -19,8 +19,8 @@ Here are the repositories by layer:
 
 The higher-numbered layers incorporate the lower-numbered layers, for this demo.
 
-* Your **command line** uses your **Web API client**.
-* Your **Web API server** uses your **application library**.
+* Your **command line** uses your **Web API "client"**.
+* Your **Web API "server"** uses your **application library**.
 
 
 ## Instructions for Web API
