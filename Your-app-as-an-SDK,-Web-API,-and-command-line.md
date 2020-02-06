@@ -35,8 +35,8 @@ python main.py
 
 Notes:
 
+* We already installed your "application library" at the base path, using `./requirements-install.sh`. This might be needed if your repo is "private".
 * Notice the `requirements.txt` file specifies the version numbers. This is important to make sure everything is compatible.
-* We already installed "your library" at the base path, using `./requirements-install.sh`. This might be needed if your repo is "private".
 
 ## Instructions for command line application
 
